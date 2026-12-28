@@ -1,3 +1,6 @@
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ﻿# 📜 eş-Şeceretü'n-Nu'mâniyye fî'd-Devleti'l-Osmâniyye — Metin, Şerh ve Aidiyet Külliyatı
 
 > *"İzâ dehalet es-Sîn fi'ş-Şîn, zahera kabru Muhyiddîn."*  
